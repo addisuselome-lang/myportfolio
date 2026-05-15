@@ -1,0 +1,299 @@
+/* ===== HOBBIES PAGE ===== */
+
+.hobbies-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hobby-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.hobby-card-featured {
+  border-color: rgba(0,212,255,0.35);
+  box-shadow: var(--shadow), var(--glow-blue);
+}
+
+.hobby-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  position: relative;
+  overflow: hidden;
+  min-height: 200px;
+}
+
+.mezmur-visual {
+  background: linear-gradient(135deg, rgba(124,58,237,0.15), rgba(0,212,255,0.08));
+  border-right: 1px solid var(--border);
+}
+
+.anime-visual {
+  background: linear-gradient(135deg, rgba(251,146,60,0.12), rgba(124,58,237,0.08));
+  border-right: 1px solid var(--border);
+}
+
+.ai-visual {
+  background: linear-gradient(135deg, rgba(0,212,255,0.12), rgba(0,255,136,0.08));
+  border-right: 1px solid var(--border);
+}
+
+.hobby-emoji {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* MUSIC WAVES */
+.hobby-waves {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 40px;
+}
+
+.wave {
+  width: 6px;
+  background: linear-gradient(180deg, #a78bfa, #7c3aed);
+  border-radius: 3px;
+  animation: wave-anim 1.2s ease-in-out infinite;
+}
+
+.w1 { height: 20px; animation-delay: 0s; }
+.w2 { height: 35px; animation-delay: 0.15s; }
+.w3 { height: 28px; animation-delay: 0.3s; }
+.w4 { height: 40px; animation-delay: 0.45s; }
+.w5 { height: 22px; animation-delay: 0.6s; }
+
+@keyframes wave-anim {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.4); }
+}
+
+/* FILM STRIP */
+.film-strip {
+  display: flex;
+  gap: 4px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+}
+
+.film-frame {
+  width: 32px; height: 32px;
+  background: rgba(251,146,60,0.1);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  border: 1px solid rgba(251,146,60,0.2);
+}
+
+/* AI NODES */
+.ai-nodes {
+  position: relative;
+  width: 160px;
+  height: 80px;
+}
+
+.ai-connections {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ai-node {
+  position: absolute;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+  box-shadow: var(--glow-blue);
+  animation: node-pulse 2s ease-in-out infinite;
+}
+
+.n1 { top: 0; left: 50%; transform: translateX(-50%); background: var(--accent-blue); }
+.n2 { top: 50%; left: 0; transform: translateY(-50%); background: var(--accent-green); animation-delay: 0.4s; }
+.n3 { top: 50%; right: 0; transform: translateY(-50%); background: var(--accent-green); animation-delay: 0.8s; }
+.n4 { bottom: 0; left: 20%; background: #a78bfa; animation-delay: 1.2s; }
+.n5 { bottom: 0; right: 20%; background: #a78bfa; animation-delay: 1.6s; }
+
+@keyframes node-pulse {
+  0%, 100% { transform: scale(1) translateX(var(--tx, 0)) translateY(var(--ty, 0)); opacity: 1; }
+  50% { transform: scale(1.4) translateX(var(--tx, 0)) translateY(var(--ty, 0)); opacity: 0.7; }
+}
+
+/* HOBBY CONTENT */
+.hobby-content {
+  padding: 2rem;
+}
+
+.hobby-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.featured-tag { color: var(--accent-blue); }
+
+.hobby-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.hobby-content p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  margin-bottom: 0.75rem;
+}
+
+.hobby-content p strong { color: var(--text-primary); }
+
+.hobby-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+/* AI READING LIST */
+.ai-reading-list {
+  margin-top: 1.25rem;
+  background: rgba(0,212,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.reading-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-blue);
+  margin-bottom: 0.5rem;
+}
+
+.ai-reading-list ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ai-reading-list li {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* QUOTE */
+.quote-section {
+  background: var(--bg-secondary);
+  padding: 4rem 2rem;
+}
+
+.quote-card {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.quote-mark {
+  font-size: 6rem;
+  line-height: 0.5;
+  color: var(--accent-blue);
+  opacity: 0.3;
+  font-family: Georgia, serif;
+  margin-bottom: 1rem;
+}
+
+blockquote {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+  font-style: italic;
+}
+
+cite {
+  display: block;
+  color: var(--accent-blue);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  font-style: normal;
+}
+
+.quote-reflection {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* FUN FACTS */
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.fact-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.fact-item:hover {
+  border-color: rgba(0,212,255,0.4);
+  transform: translateY(-4px);
+}
+
+.fact-emoji {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.fact-item p {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .hobby-card {
+    grid-template-columns: 1fr;
+  }
+  .hobby-visual {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    min-height: 140px;
+  }
+}

@@ -1,0 +1,312 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates & Skills | Solomie Addisu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="certificates.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon"><img src="my picture.jpg" alt="SA" /></div>
+      <span class="nav-logo-text">Solomie<span>.dev</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html" class="active">Certificates</a></li>
+      <li><a href="hobbies.html">Interests</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero-title">Certificates & <span>Skills</span></h1>
+        <p class="page-hero-sub">Verified credentials and technical competencies.</p>
+      </div>
+    </section>
+
+    
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">My <span>Certifications</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="certs-grid">
+
+          <div class="cert-card card">
+            <div class="cert-logo udacity">
+              <span>U</span>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer">Udacity</div>
+              <h3 class="cert-title">AI & Machine Learning</h3>
+              <p class="cert-desc">
+                Completed comprehensive AI and Machine Learning courses covering supervised learning,
+                neural networks, deep learning fundamentals, and practical model deployment.
+                Applied knowledge directly to the Agricultural AI project.
+              </p>
+              <div class="cert-tags">
+                <span class="badge badge-blue">Machine Learning</span>
+                <span class="badge badge-green">Deep Learning</span>
+                <span class="badge badge-purple">Neural Networks</span>
+                <span class="badge badge-orange">Python</span>
+              </div>
+              <div class="cert-footer">
+                <span class="badge badge-green">✓ Verified</span>
+                <a href="udacity.pdf" target="_blank" class="btn btn-outline cert-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 9 20 9"/></svg>
+                  View Certificate
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-card card">
+            <div class="cert-logo andromeda">
+              <span>A</span>
+            </div>
+            <div class="cert-info">
+              <div class="cert-issuer">Andromeda Design Institute</div>
+              <h3 class="cert-title">Graphics Design</h3>
+              <p class="cert-desc">
+                Professional certification in Graphics Design covering brand identity, typography,
+                color theory, digital illustration, and print design. Equipped with industry-standard
+                tools and design thinking methodology.
+              </p>
+              <div class="cert-tags">
+                <span class="badge badge-blue">Adobe Suite</span>
+                <span class="badge badge-green">Brand Identity</span>
+                <span class="badge badge-purple">Typography</span>
+                <span class="badge badge-orange">UI Design</span>
+              </div>
+              <div class="cert-footer">
+                <span class="badge badge-green">✓ Verified</span>
+                <a href="andromeda.pdf" target="_blank" class="btn btn-outline cert-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 9 20 9"/></svg>
+                  View Certificate
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        
+        <div class="cert-previews">
+          <div class="cert-preview-item">
+            <div class="cert-preview-label">
+              <span class="cert-preview-dot udacity-dot"></span>
+              Udacity — AI &amp; Machine Learning Certificate
+            </div>
+            <div class="cert-preview-frame">
+              <iframe src="udacity.pdf" title="Udacity AI Certificate" loading="lazy"></iframe>
+              <a href="udacity.pdf" target="_blank" class="cert-preview-overlay">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Open Full PDF
+              </a>
+            </div>
+          </div>
+          <div class="cert-preview-item">
+            <div class="cert-preview-label">
+              <span class="cert-preview-dot andromeda-dot"></span>
+              Andromeda — Graphics Design Certificate
+            </div>
+            <div class="cert-preview-frame">
+              <iframe src="andromeda.pdf" title="Andromeda Design Certificate" loading="lazy"></iframe>
+              <a href="andromeda.pdf" target="_blank" class="cert-preview-overlay">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Open Full PDF
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="skills-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & <span>Expertise</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-category card">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🤖</span>
+              <h3>AI / Machine Learning</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Python</span><span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="90" style="background: linear-gradient(90deg, var(--accent-blue), var(--accent-green));"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>TensorFlow / Keras</span><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="75" style="background: linear-gradient(90deg, #ff6b35, #f7c59f);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Computer Vision (OpenCV)</span><span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="70" style="background: linear-gradient(90deg, var(--accent-green), #00cc6a);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Data Analysis (NumPy/Pandas)</span><span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="80" style="background: linear-gradient(90deg, #a78bfa, #7c3aed);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category card">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🌐</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>HTML5 / CSS3</span><span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="88" style="background: linear-gradient(90deg, #e34c26, #f06529);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>JavaScript (ES6+)</span><span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="78" style="background: linear-gradient(90deg, #f7df1e, #e6c800);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Node.js / Express</span><span class="skill-pct">65%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="65" style="background: linear-gradient(90deg, #68a063, #3c873a);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Responsive Design</span><span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="85" style="background: linear-gradient(90deg, var(--accent-blue), #0099cc);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category card">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🎨</span>
+              <h3>Design</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Adobe Illustrator</span><span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="82" style="background: linear-gradient(90deg, #ff9a00, #ff6a00);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Adobe Photoshop</span><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="75" style="background: linear-gradient(90deg, #31a8ff, #0070d1);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>UI/UX Design</span><span class="skill-pct">72%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="72" style="background: linear-gradient(90deg, #a78bfa, #7c3aed);"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label">
+                  <span>Brand Identity</span><span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="80" style="background: linear-gradient(90deg, var(--accent-green), #00cc6a);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category card">
+            <div class="skill-cat-header">
+              <span class="skill-cat-icon">🛠️</span>
+              <h3>Tools & Other</h3>
+            </div>
+            <div class="skill-tags-grid">
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Jupyter</span>
+              <span class="skill-tag">Docker (basics)</span>
+              <span class="skill-tag">Agile / Scrum</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">&lt;SA /&gt;</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 Solomie Addisu. Crafted with passion in Gondar, Ethiopia.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

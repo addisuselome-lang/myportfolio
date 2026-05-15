@@ -1,0 +1,275 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Solomie Addisu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="projects.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon"><img src="my picture.jpg" alt="SA" /></div>
+      <span class="nav-logo-text">Solomie<span>.dev</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="hobbies.html">Interests</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero-title">Building <span>Real Solutions</span></h1>
+        <p class="page-hero-sub">From AI-powered agriculture to security systems — code that matters.</p>
+      </div>
+    </section>
+
+    
+    <section class="featured-project">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured <span>Project</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="fp-card">
+          <div class="fp-badge-row">
+            <span class="badge badge-green">🌟 Flagship Project</span>
+            <span class="badge badge-orange">Active Development</span>
+            <a href="https://github.com/addisuselome-lang/agro-ai" target="_blank" class="fp-gh-badge">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              addisuselome-lang / agro-ai
+              <span class="fp-gh-star">⭐ 1</span>
+            </a>
+          </div>
+          <div class="fp-grid">
+            <div class="fp-info">
+              <h2 class="fp-title">🌿 Agro-AI — Crop Disease Detector</h2>
+              <p class="fp-subtitle">Offline-capable AI assistant for Ethiopian farmers — English &amp; Amharic</p>
+              <p class="fp-desc">
+                An <strong>offline-capable agricultural AI system</strong> that detects crop diseases from photos
+                using EfficientNet-B0 (38 disease classes across 14 crops) and provides expert farming advice
+                in both <strong>English and Amharic</strong>. Includes voice input/output, weather awareness,
+                and a full chat history — all running locally with no internet required.
+              </p>
+              <div class="fp-highlights">
+                <div class="fp-highlight-item">
+                  <span class="fph-icon">🔬</span>
+                  <div>
+                    <strong>Offline Disease Detection</strong>
+                    <span>EfficientNet-B0 classifies 38 diseases — no internet needed</span>
+                  </div>
+                </div>
+                <div class="fp-highlight-item">
+                  <span class="fph-icon">💬</span>
+                  <div>
+                    <strong>Multilingual Chat</strong>
+                    <span>English &amp; Amharic with auto language detection</span>
+                  </div>
+                </div>
+                <div class="fp-highlight-item">
+                  <span class="fph-icon">🎤</span>
+                  <div>
+                    <strong>Voice Input / Output</strong>
+                    <span>Speech-to-Text and Text-to-Speech for farmers who prefer speaking</span>
+                  </div>
+                </div>
+                <div class="fp-highlight-item">
+                  <span class="fph-icon">🌦️</span>
+                  <div>
+                    <strong>Weather Awareness</strong>
+                    <span>Fetches local weather to give proactive farming advice</span>
+                  </div>
+                </div>
+              </div>
+              <div class="fp-tech-stack">
+                <span class="badge badge-blue">Python</span>
+                <span class="badge badge-green">FastAPI</span>
+                <span class="badge badge-purple">PyTorch</span>
+                <span class="badge badge-blue">EfficientNet-B0</span>
+                <span class="badge badge-orange">SQLite</span>
+                <span class="badge badge-green">Amharic NLP</span>
+                <span class="badge badge-purple">pyttsx3</span>
+                <span class="badge badge-blue">OpenWeatherMap</span>
+              </div>
+              <div class="fp-actions">
+                <a href="https://github.com/addisuselome-lang/agro-ai" target="_blank" class="btn btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  View on GitHub
+                </a>
+                <a href="https://github.com/addisuselome-lang/agro-ai/blob/main/README.md" target="_blank" class="btn btn-outline">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 9 20 9"/></svg>
+                  Read Docs
+                </a>
+              </div>
+            </div>
+            <div class="fp-visual">
+              <div class="fp-mockup">
+                <div class="mockup-header">
+                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                  <span class="mockup-title">disease_classifier.py</span>
+                </div>
+                <pre class="mockup-code"><span class="c-keyword">import</span> torch
+<span class="c-keyword">from</span> torchvision <span class="c-keyword">import</span> models
+
+<span class="c-keyword">class</span> <span class="c-class">DiseaseClassifier</span>:
+  <span class="c-keyword">def</span> <span class="c-class">__init__</span>(self):
+    self.model <span class="c-op">=</span> models
+      .efficientnet_b0(pretrained<span class="c-op">=</span><span class="c-keyword">False</span>)
+    self.classes <span class="c-op">=</span> <span class="c-str">38</span>  <span class="c-keyword"># PlantVillage</span>
+    self.crops <span class="c-op">=</span> [
+      <span class="c-str">"Tomato"</span>, <span class="c-str">"Potato"</span>,
+      <span class="c-str">"Pepper"</span>, <span class="c-str">"Corn"</span>,
+      <span class="c-str">"Apple"</span>, <span class="c-str">"Grape"</span> <span class="c-str">...</span>
+    ]
+
+  <span class="c-keyword">def</span> <span class="c-class">predict</span>(self, image) <span class="c-op">-></span> dict:
+    <span class="c-keyword">return</span> {
+      <span class="c-str">"disease"</span>: self._infer(image),
+      <span class="c-str">"confidence"</span>: <span class="c-str">0.947</span>,
+      <span class="c-str">"lang"</span>: <span class="c-str">"am"</span>  <span class="c-keyword"># Amharic</span>
+    }</pre>
+                <div class="mockup-status">
+                  <span class="status-dot"></span>
+                  <span>38 classes · 14 crops · offline</span>
+                </div>
+              </div>
+              <div class="fp-api-box">
+                <div class="fp-api-title">API Endpoints</div>
+                <div class="fp-api-row"><span class="api-method post">POST</span><span class="api-path">/api/detect</span></div>
+                <div class="fp-api-row"><span class="api-method post">POST</span><span class="api-path">/api/chat</span></div>
+                <div class="fp-api-row"><span class="api-method post">POST</span><span class="api-path">/api/voice/transcribe</span></div>
+                <div class="fp-api-row"><span class="api-method get">GET</span><span class="api-path">/api/detections</span></div>
+                <div class="fp-api-row"><span class="api-method get">GET</span><span class="api-path">/api/sessions</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="other-projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Other <span>Projects</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+
+          <div class="card proj-card">
+            <div class="proj-card-header">
+              <span class="proj-icon">🔐</span>
+              <div class="proj-links">
+                <a href="https://github.com/addisuselome-lang" target="_blank" title="GitHub" class="proj-link-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Security Management System</h3>
+            <p>A collaborative group project building a security-focused management system designed to be transitioned into a professional-grade product. Covers authentication, access control, and audit logging.</p>
+            <div class="proj-tags">
+              <span class="badge badge-blue">Node.js</span>
+              <span class="badge badge-green">Express</span>
+              <span class="badge badge-purple">MongoDB</span>
+              <span class="badge badge-orange">JWT Auth</span>
+            </div>
+            <div class="proj-footer">
+              <span class="badge badge-purple">Group Project</span>
+              <span class="proj-status">🔄 In Progress</span>
+            </div>
+          </div>
+
+          <div class="card proj-card">
+            <div class="proj-card-header">
+              <span class="proj-icon">🎨</span>
+              <div class="proj-links">
+                <a href="#" title="View" class="proj-link-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Graphic Design Portfolio</h3>
+            <p>A curated collection of graphic design work created using professional tools. Includes brand identity, poster design, and digital illustrations — certified by Andromeda Design Institute.</p>
+            <div class="proj-tags">
+              <span class="badge badge-blue">Adobe Illustrator</span>
+              <span class="badge badge-green">Photoshop</span>
+              <span class="badge badge-purple">Canva Pro</span>
+            </div>
+            <div class="proj-footer">
+              <span class="badge badge-green">Certified</span>
+              <span class="proj-status">✅ Completed</span>
+            </div>
+          </div>
+
+          <div class="card proj-card">
+            <div class="proj-card-header">
+              <span class="proj-icon">🌐</span>
+              <div class="proj-links">
+                <a href="https://github.com/addisuselome-lang/portfolio" target="_blank" title="GitHub" class="proj-link-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>This very website — a fully responsive, dark-themed portfolio built from scratch using HTML5, CSS3, and vanilla JavaScript. No frameworks, just clean and fast code.</p>
+            <div class="proj-tags">
+              <span class="badge badge-blue">HTML5</span>
+              <span class="badge badge-green">CSS3</span>
+              <span class="badge badge-purple">JavaScript</span>
+              <span class="badge badge-orange">Node.js</span>
+            </div>
+            <div class="proj-footer">
+              <span class="badge badge-blue">Personal</span>
+              <span class="proj-status">✅ Live</span>
+            </div>
+          </div>
+
+          <div class="card proj-card proj-card-coming">
+            <div class="proj-card-header">
+              <span class="proj-icon">🔮</span>
+            </div>
+            <h3>Next Project</h3>
+            <p>Always building something new. Follow my GitHub to stay updated on upcoming projects in AI, web development, and beyond.</p>
+            <div class="proj-tags">
+              <span class="badge badge-purple">Coming Soon</span>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/addisuselome-lang" target="_blank" class="btn btn-outline" style="font-size:0.8rem; padding: 0.5rem 1rem;">Follow on GitHub</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">&lt;SA /&gt;</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 Solomie Addisu. Crafted with passion in Gondar, Ethiopia.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

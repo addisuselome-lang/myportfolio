@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solomie Addisu | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon"><img src="my picture.jpg" alt="SA" /></div>
+      <span class="nav-logo-text">Solomie<span>.dev</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="hobbies.html">Interests</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    
+    <section class="hero">
+      <div class="hero-bg-orb orb1"></div>
+      <div class="hero-bg-orb orb2"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="status-dot"></span>
+          <span>Available for Opportunities</span>
+        </div>
+        <p class="hero-greeting">Hello, World! I'm</p>
+        <h1 class="hero-name">Solomie <span class="hero-name-accent">Addisu</span></h1>
+        <div class="hero-typing-wrapper">
+          <span class="hero-typing-prefix">I am a&nbsp;</span><span class="hero-typing-text" id="typingText"></span><span class="hero-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          3rd-year Information Systems student at the <strong>University of Gondar</strong>,
+          building offline AI tools for Ethiopian farmers — including <strong>Agro-AI</strong>,
+          a crop disease detector that works in English and Amharic with no internet required.
+        </p>
+        <div class="hero-cta">
+          <a href="projects.html" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+            View Projects
+          </a>
+          <a href="contact.html" class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            Get In Touch
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Years Coding</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">AI</span>
+            <span class="stat-label">Focused</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-avatar-ring">
+          <div class="hero-avatar">
+            <img src="my picture.jpg" alt="Solomie Addisu" class="avatar-photo" />
+          </div>
+          <div class="ring ring1"></div>
+          <div class="ring ring2"></div>
+          <div class="ring ring3"></div>
+          <div class="orbit-dot dot1"></div>
+          <div class="orbit-dot dot2"></div>
+          <div class="orbit-dot dot3"></div>
+        </div>
+        <div class="hero-code-card">
+          <div class="code-card-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="code-filename">profile.py</span>
+          </div>
+          <pre class="code-body"><span class="c-keyword">class</span> <span class="c-class">Developer</span>:
+  name <span class="c-op">=</span> <span class="c-str">"Solomie Addisu"</span>
+  role <span class="c-op">=</span> <span class="c-str">"AI Engineer"</span>
+  skills <span class="c-op">=</span> [
+    <span class="c-str">"Python"</span>, <span class="c-str">"ML/CV"</span>,
+    <span class="c-str">"Web Dev"</span>, <span class="c-str">"Design"</span>
+  ]
+  status <span class="c-op">=</span> <span class="c-str">"Building the future"</span></pre>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="quick-skills">
+      <div class="container">
+        <p class="qs-label">Tech Stack</p>
+        <div class="qs-grid">
+          <div class="qs-item"><span class="qs-icon">🐍</span><span>Python</span></div>
+          <div class="qs-item"><span class="qs-icon">🤖</span><span>AI / ML</span></div>
+          <div class="qs-item"><span class="qs-icon">👁️</span><span>Computer Vision</span></div>
+          <div class="qs-item"><span class="qs-icon">🌐</span><span>Web Dev</span></div>
+          <div class="qs-item"><span class="qs-icon">🎨</span><span>UI Design</span></div>
+          <div class="qs-item"><span class="qs-icon">🔒</span><span>Security</span></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="featured">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">What I <span>Do</span></h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="featured-grid">
+          <div class="card feat-card">
+            <div class="feat-icon">�</div>
+            <h3>Agro-AI</h3>
+            <p>Offline crop disease detector using EfficientNet-B0 — 38 diseases across 14 crops. Supports English & Amharic, voice I/O, and weather-aware farming advice.</p>
+            <a href="projects.html" class="feat-link">Explore Project →</a>
+          </div>
+          <div class="card feat-card">
+            <div class="feat-icon">🔐</div>
+            <h3>Security Systems</h3>
+            <p>Collaborating on a group security-focused system designed to be transitioned into a professional-grade product.</p>
+            <a href="projects.html" class="feat-link">View Details →</a>
+          </div>
+          <div class="card feat-card">
+            <div class="feat-icon">🎓</div>
+            <h3>Certified Skills</h3>
+            <p>Certified in AI/ML via Udacity and Graphics Design via Andromeda — combining technical depth with creative visual communication.</p>
+            <a href="certificates.html" class="feat-link">See Certificates →</a>
+          </div>
+          <div class="card feat-card">
+            <div class="feat-icon">🤝</div>
+            <h3>Social Impact</h3>
+            <p>Volunteer at "Mena" organization, providing community support and demonstrating that technology and compassion go hand in hand.</p>
+            <a href="about.html" class="feat-link">My Story →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-inner">
+          <div class="cta-text">
+            <h2>Let's Build Something <span>Remarkable</span></h2>
+            <p>Open to internships, collaborations, and research opportunities.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">&lt;SA /&gt;</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 Solomie Addisu. Crafted with passion in Gondar, Ethiopia.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
